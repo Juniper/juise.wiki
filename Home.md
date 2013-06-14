@@ -36,3 +36,19 @@ If we knew what it was we were doing, it would not be called
 research, would it?
     -- Albert Einstein
 ```
+
+## Building juise
+
+To build juise from the git repo:
+
+    git clone https://github.com/Juniper/juise.git
+    cd juise
+    sh ./bin/setup.sh
+    cd build
+    ../configure
+    make
+    make test
+    make install
+
+We use "build" to keep object files and generated files away from the
+source tree.
