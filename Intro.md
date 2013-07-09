@@ -56,7 +56,7 @@ revolving around script development.  These projects are still under
 development.
 
 See the [history section of the
-manual](http://juniper.github.io/juise/juise-manual.html#server) for
+manual](http://juniper.github.io/juise/juise-manual.html#history) for
 additional information.
 
 ```
