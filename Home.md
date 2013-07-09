@@ -37,6 +37,6 @@ The following information will be helpful to new juise users:
 
 - [An Introduction to JUISE](https://github.com/Juniper/juise/wiki/Intro)
 
-- [The juise Manual](http://juniper.github.io//juise-manual.html)
+- [The juise Manual](http://juniper.github.io/juise/juise-manual.html)
 
 - [Building juise](https://github.com/Juniper/juise/wiki/Building)
