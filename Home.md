@@ -15,7 +15,7 @@
 
 JUISE is the JUNOS User Interface Scripting Environment, a set of
 tools that allow development and testing of SLAX scripts targeting the
-[JUNOS](http://www.juniper.net/products/junos/).  software from
+[JUNOS](http://www.juniper.net/products/junos/) software from
 [Juniper Networks](http://juniper.net).  Users can develop scripts in
 their desktop environment, performing the code/test/debug cycle in a
 more natural way. Tools for developers are available, including a
@@ -33,7 +33,7 @@ should be completed shortly.
 
 The following information will be helpful to new juise users:
 
-- [The libslax project page](https://github.com/Juniper/libslax)
+- [The libslax project page](https://github.com/Juniper/libslax/wiki)
 
 - [An Introduction to JUISE](https://github.com/Juniper/juise/wiki/Intro)
 
