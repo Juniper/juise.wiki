@@ -1,3 +1,14 @@
+<!---
+# $Id$
+#
+# Copyright 2013, Juniper Networks, Inc.
+# All rights reserved.
+# This SOFTWARE is licensed under the LICENSE provided in the
+# ../Copyright file. By downloading, installing, copying, or otherwise
+# using the SOFTWARE, you agree to be bound by the terms of that
+# LICENSE.
+#-->
+
 ## How to build juise
 
 Building juise invokes four steps: 
@@ -135,17 +146,17 @@ If you want to use the regression tests from libxslt, add the
 
 The juise-specific options are:
 
-```
+<pre>
   --enable-warnings    Turn on compiler warnings
   --enable-debug    Turn on debugging
   --enable-readline    Enable support for GNU readline
   --enable-libedit    Enable support for libedit (BSD readline)
   --enable-printflike    Enable use of GCC __printflike attribute
  
-  --with-libxml-prefix=PFX           Specify location of libxml config
-  --with-libxml-include-prefix=PFX   Specify location of libxml headers
-  --with-libxml-libs-prefix=PFX      Specify location of libxml libs
-  --with-libxml-src=DIR              For libxml thats not installed yet (sets all three above)
+  --with-libxml-prefix=PFX            Specify location of libxml config
+  --with-libxml-include-prefix=PFX    Specify location of libxml headers
+  --with-libxml-libs-prefix=PFX       Specify location of libxml libs
+  --with-libxml-src=DIR               For libxml thats not installed yet (sets all three above)
   --with-libxslt-prefix=PFX           Specify location of libxslt config
   --with-libxslt-include-prefix=PFX   Specify location of libxslt headers
   --with-libxslt-libs-prefix=PFX      Specify location of libxslt libs
@@ -160,17 +171,17 @@ The juise-specific options are:
   --with-sqlite3-prefix=PFX           Specify location of sqlite3 config
   --with-sqlite3-include-prefix=PFX   Specify location of sqlite3 headers
   --with-sqlite3-libs-prefix=PFX      Specify location of sqlite3 libs
-  --with-pcre             Enable pcre support (default yes)
-  --with-lighttpd-src=DIR        Specify location of lighttpd src
-  --with-lighttpd-obj=DIR        Specify location of lighttpd obj
+  --with-pcre                  Enable pcre support (default yes)
+  --with-lighttpd-src=DIR      Specify location of lighttpd src
+  --with-lighttpd-obj=DIR      Specify location of lighttpd obj
   --with-lighttpd-mod=DIR      Specify location of lighttpd mods
   --with-lighttpd-lib=DIR      Specify location of lighttpd libraries
-  --with-juise-dir=DIR           Specify location of juise files
-  --with-script-dir=DIR           Specify location of juise scripts
+  --with-juise-dir=DIR         Specify location of juise files
+  --with-script-dir=DIR        Specify location of juise scripts
   --with-web-dir=DIR           Specify location of web server
   --with-cgi-dir=DIR           Specify location of cgi files
   --with-php-cgi=DIR           Specify location of php-cgi binary
-```
+</pre>
 
 If these packages (libxml2, libxslt, libslax) are installed normally,
 then their options are not needed.
