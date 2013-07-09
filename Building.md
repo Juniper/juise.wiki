@@ -85,6 +85,9 @@ make test
 sudo make install
 </pre>
 
+We'll step through each of these commands, with more complete
+explanations. 
+
 #### Setting up the build
 
 [If you downloaded a distfile, you can skip this step.]
