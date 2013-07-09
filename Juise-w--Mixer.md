@@ -1,4 +1,15 @@
-# Background
+<!---
+# $Id$
+#
+# Copyright 2013, Juniper Networks, Inc.
+# All rights reserved.
+# This SOFTWARE is licensed under the LICENSE provided in the
+# ../Copyright file. By downloading, installing, copying, or otherwise
+# using the SOFTWARE, you agree to be bound by the terms of that
+# LICENSE.
+#-->
+
+## Background
 
 Juise is the command line tool used to invoke SLAX scripts.  It is
 also invoke from lighttpd in response to web requests.
@@ -17,7 +28,7 @@ making prompting a non-issue.  When prompting it needed (in JUNOS), we
 use a "juise-askpass" binary to pass the requests back to the juise
 program.
 
-# Problem Description
+## Problem Description
 
 Juise does not currently take advantage of mixer.  For the command
 line version, this is missed opportunity, and prevents us from keeping
@@ -27,7 +38,7 @@ But when juise is invoked from lighttpd, there's no mechanism for (a)
 reuse of mixer content, configured device, or groups, and (b)
 prompting the user for hostkey and pass* issues.
 
-# Solution
+## Solution
 
 1. The browser will pass an identifier in any lighttpd URL that
 invokes a SLAX script.
