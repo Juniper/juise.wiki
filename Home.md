@@ -25,6 +25,26 @@ debugger, a profiler, a call-flow tracing mechanism, and trace files.
 
 ### 2013-07-09
 
+We're here!  We are now moved over to github, and while it's still
+a bit of an adjustment, things are working well.
+
+Take a gander at our
+[source code](https://github.com/Juniper/juise),
+[documentation](http://juniper.github.io/juise/juise-manual.html),
+[wiki articles](https://github.com/Juniper/juise/wiki), and
+[releases](https://github.com/Juniper/juise/releases).  We're
+following the
+[nvie.com](http://nvie.com/posts/a-successful-git-branching-model/)
+branching model, so we're doing development under the `develop`
+branch, and will use `master` as a more stable build.
+
+If you see issues remaining, please raise them and I'll address them
+ASAP.
+
+
+
+### 2013-07-09
+
 juise is in the process of moving from googlecode to
 github.  This move is taking longer than expected, but
 should be completed shortly.
