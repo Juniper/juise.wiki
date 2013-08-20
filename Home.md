@@ -23,6 +23,15 @@ debugger, a profiler, a call-flow tracing mechanism, and trace files.
 
 ## News
 
+### 2013-08-20
+
+Turned on Travis-ci.org links:
+
+- Build Status
+
+  - Master Branch: [![master](https://travis-ci.org/Juniper/juise.png?branch=master)](https://travis-ci.org/Juniper/juise?branch=master)
+  - Develop Branch: [![develop](https://travis-ci.org/Juniper/juise.png?branch=develop)](https://travis-ci.org/Juniper/juise?branch=develop)
+
 ### 2013-07-09
 
 We're here!  We are now moved over to github, and while it's still
