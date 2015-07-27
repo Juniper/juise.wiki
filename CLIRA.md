@@ -9,6 +9,8 @@ command text box similar to how commands are executed on a JUNOS device CLI.
 The scope for the __CLIRA__ app is limitless and not bound to just JUNOS device
 interactions. 
 
+CLIRA discussion forum: https://groups.google.com/forum/#!forum/clira-users
+
 Getting started
 ---
 
