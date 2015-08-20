@@ -18,11 +18,15 @@ Getting started
 
 Download the __CLIRA__ setup from the link below and double click to install.
 
-Windows setup : [CLIRA-0.7.0-x86.exe](https://github.com/Juniper/juise/releases/download/0.7.0/clira-0.7.0-x86.exe)
+Windows 64-bit setup : [clira-0.7.0-2-Win-x64.zip](https://github.com/Juniper/juise/releases/download/0.7.0/clira-0.7.0-2-Win-x64.zip)
 
-Mac setup : [CLIRA-0.7.0.dmg](https://github.com/Juniper/juise/releases/download/0.7.0/CLIRA-0.7.0.dmg)
+Windows 32-bit setup : [clira-0.7.0-2-Win-x86.zip](https://github.com/Juniper/juise/releases/download/0.7.0/clira-0.7.0-2-Win-x86.zip)
 
-Debian setup: [CLIRA_0.7.0_amd64.deb](https://github.com/Juniper/juise/releases/download/0.7.0/juise_0.7.0_amd64.deb)
+Mac setup : [CLIRA-0.7.0-2.dmg](https://github.com/Juniper/juise/releases/download/0.7.0/CLIRA-0.7.0-2.dmg)
+
+Debian setup: [juise_0.7.0-2.amd64.deb](https://github.com/Juniper/juise/releases/download/0.7.0/juise_0.7.0-2.amd64.deb)
+
+RPM setup: [juise-0.7.0-2.x86_64.rpm](https://github.com/Juniper/juise/releases/download/0.7.0/juise-0.7.0-2.x86_64.rpm)
 
 Once this process is completed, you can verify if __CLIRA__ is up and running
 by pointing your browser to :
